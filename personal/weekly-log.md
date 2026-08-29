@@ -46,13 +46,16 @@ Three things next week:
 
 ## Week of 2026-08-30
 
-PRIMARY: Top Plate (default — FILI audit due Sep 5)
+PRIMARY: Top Plate
   Number:            [awaiting App Store review]
-  Moved since last:  n/a — first entry
+  Moved since last:  n/a - first entry
   Shipped this week: [ ]
 
-SECONDARY (maintenance, ≤2 hrs):
-  FILI — status unresolved, see personal/fili-status-audit.md
+FILI: dead, called 2026-08-29. Close-out only, ~2 hrs, this week:
+  [ ] docs/fili-postmortem.md filled in
+  [ ] Sophie told by phone, money settled
+  [ ] Assets dispositioned (LLC, domain, handle)
+  After this week FILI does not appear in this log again.
 
 CRE:
   Calls/emails:      0
@@ -61,13 +64,14 @@ CRE:
   Trades logged:     0
 
 SCHOOL:
-  Packets:           behind — count them and write the number
+  BFI:               3 hrs/day - is this catch-up or steady state? Recheck week 5.
+  Packets:           [X done / X remaining - write the actual number]
   Anything on fire:  [ ]
 
 What I avoided this week, and why:
   [ ]
 
 Three things next week:
-  1. Answer the ten FILI questions. Sep 5.
-  2. First 5 CRE calls — Gainesville, for practice.
-  3. Instrumentation + zero-state fix in Top Plate before approval.
+  1. FILI close-out. All three items. Once, then done.
+  2. Instrumentation + zero-state in Top Plate before approval.
+  3. First 5 CRE calls - Gainesville, for practice.

@@ -57,4 +57,4 @@ Both founders have equal equity and co-decision authority per signed founder agr
 
 ---
 
-**Status (2026-08-29):** Unreconciled. The plan above is pre-launch and has not been checked against reality — planned go-live was ~Aug 19 and nothing in `ROADMAP.md` or the KPI tracker has been marked done. Resolve with [`personal/fili-status-audit.md`](personal/fili-status-audit.md) by Sep 5, then update these docs to match what actually happened.
+**Status: discontinued 2026-08-29.** The fall pilot was called — no signed producer, no production run, no units sold. See [`docs/fili-postmortem.md`](docs/fili-postmortem.md) for what happened, what it cost, and what carries forward. The recipe, spec sheet and producer pipeline research remain valid; re-entry requires a signed producer contract 90 days ahead of any launch date.

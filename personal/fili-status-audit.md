@@ -1,6 +1,27 @@
-# FILI status audit
+# FILI status audit — **RESOLVED 2026-08-29**
 
-**Answer by: Saturday, Sep 5, 2026. Ten minutes of honesty, not a work session.**
+> **Outcome: dead.** Noah called the fall pilot on Aug 29. No signed producer
+> contract, no production run, no units sold, three weeks of the semester already
+> gone. This lands on the third branch of the decision tree below, which was
+> written before the answer was known — that's the point of pre-committing.
+>
+> **The call is made. It is not finished until three things happen:**
+> 1. `docs/fili-postmortem.md` filled in — one sitting, ~15 min.
+> 2. Sophie told by phone. Equal equity, signed co-decision rights, no unilateral
+>    pivots — it's in the agreement and it's in `CLAUDE.md`. She did real work
+>    here. A kill she finds out about from a repo is the version that costs you
+>    the relationship.
+> 3. Assets dispositioned and money settled — list is in the post-mortem.
+>
+> Until those are done this is a fade, not a finish, and the whole reason to kill
+> it deliberately was to not have another fade. Budget ~2 hours, this week, once.
+>
+> The questions and decision rules below are kept as the record of how the call
+> was made.
+
+---
+
+**Original doc, written 2026-08-29 before the answer was in:**
 
 ---
 

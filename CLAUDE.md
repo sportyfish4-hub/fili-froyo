@@ -2,13 +2,14 @@
 
 Single-SKU frozen Greek yogurt, launching Snag UF August 2026. Co-founders: Noah Fisher + Sophie.
 
-> **Status as of 2026-08-29 — UNRECONCILED.** Everything below this line is the
-> *plan*, written pre-launch. It has not been checked against reality. The planned
-> go-live was ~Aug 19; every checkbox in `ROADMAP.md` is still empty and every
-> "Actual" in `outputs/weekly-kpi-tracker.md` still reads `[TBD]`. Do not treat
-> milestone statuses in this file as current. Resolve via
-> `personal/fili-status-audit.md` (due Sep 5), then update this file with what
-> actually happened.
+> **Status: DISCONTINUED 2026-08-29.** The fall 2026 pilot was called by Noah on
+> Aug 29 — no signed producer contract, no production run, no units sold. Planned
+> go-live was ~Aug 19. Everything below this line is the *plan* as written
+> pre-launch and is retained as a record, not as current status: no milestone in
+> this file was completed. Post-mortem and asset disposition:
+> `docs/fili-postmortem.md`. Recipe, spec sheet and the six-deep producer
+> pipeline stay valid if this is ever restarted — re-entry condition is a signed
+> producer contract 90 days before any target launch date.
 
 ## Quick facts
 

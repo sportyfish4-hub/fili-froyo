@@ -188,25 +188,39 @@ version of the same result.
 
 ---
 
-## Sequence
+## Sequence — scoped to 5–6 hrs/week
 
-**Before approval (this week)**
-- [ ] Instrumentation in and verified on your own device
-- [ ] Zero-state = one question, not ten empty slots
-- [ ] Share card looks right at thumbnail size and carries the name
-- [ ] Friends surface hidden at zero friends
-- [ ] List of 30 names for Tier 1, written down before you need it
+School is ~37 hrs/week (BFI at 3/day). That's the constraint, so this is trimmed
+to what actually fits. Front-load the one-time work, then hold a light weekly
+rhythm.
 
-**Approval week**
-- [ ] 30 texts, one at a time, day of approval
-- [ ] Three format-first videos posted, not three app ads
-- [ ] Numbers logged in `personal/weekly-log.md` every Sunday
+**Weeks 1–2 — ~10 one-time hours, before and at approval**
+- [ ] Instrumentation in and verified on your own device (~2–3 hrs). Do this
+      first. Without it the week-3 gate is unmeasurable and you'll argue past it.
+- [ ] Zero-state = one question, not ten empty slots (~2 hrs)
+- [ ] Share card readable at thumbnail size, carries the name (~2 hrs)
+- [ ] Friends surface hidden at zero friends (~30 min)
+- [ ] Write the list of 30 Tier-1 names before you need it (~20 min)
+- [ ] **30 texts, one at a time, the day it approves** (~1 hr). Highest-return
+      hour in this entire document. Do not batch it into a broadcast.
 
-**Weeks 2–3**
-- [ ] Talk to five people who stopped using it. Actual conversations. This is
-      worth more than the analytics dashboard.
-- [ ] Ship repeats-as-a-feature if week-2 signal is soft
-- [ ] Week-3 gate, honestly, on the date
+**Weeks 3–14 — ~4–5 hrs/week**
+- [ ] 2–3 format-first videos a week (~2 hrs). The card is the content; "ranking
+      every meal I cooked this month" works as a video on its own merits. Not app ads.
+- [ ] Talk to five people who stopped using it (~1 hr, once, around week 3).
+      Worth more than the analytics dashboard.
+- [ ] Numbers into `personal/weekly-log.md` every Sunday (~5 min)
+- [ ] Small fixes only. Whatever's left.
+
+**Deferred to winter break — deliberately, not by accident**
+- Repeats-as-a-feature (Fix 2) and recipe-attach (Fix 3) are multi-day builds.
+  They do not fit in a 5-hour week around BFI, and half-building them in October
+  is worse than not starting.
+- Break is ~3 weeks with no school. Build then — and by then the week-3 and
+  week-6 numbers plus five user conversations will tell you which version to
+  build, instead of guessing now.
+
+Fall is launch, measure, talk to users. Winter is fix.
 
 ---
 
