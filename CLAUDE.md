@@ -2,6 +2,14 @@
 
 Single-SKU frozen Greek yogurt, launching Snag UF August 2026. Co-founders: Noah Fisher + Sophie.
 
+> **Status as of 2026-08-29 — UNRECONCILED.** Everything below this line is the
+> *plan*, written pre-launch. It has not been checked against reality. The planned
+> go-live was ~Aug 19; every checkbox in `ROADMAP.md` is still empty and every
+> "Actual" in `outputs/weekly-kpi-tracker.md` still reads `[TBD]`. Do not treat
+> milestone statuses in this file as current. Resolve via
+> `personal/fili-status-audit.md` (due Sep 5), then update this file with what
+> actually happened.
+
 ## Quick facts
 
 - **Product:** 16oz pint, tart Greek yogurt formula (300g Fage 2% + 50g kefir + 40g honey + 12g lemon + 1g salt)
@@ -142,6 +150,7 @@ Per pint: ~410 cal · ~36g protein · ~9g fat · ~48g carbs (~33g added sugar)
 - **docs/** — business plan, timeline, producer call notes, supplier contracts, legal
 - **outputs/** — pull-through reports, KPI tracking, weekly updates for review
 - **web/** — filifroyo.com site code + assets (linked from webproj/fili/site/)
+- **personal/** — Noah's operating layer: which venture gets the semester, recruiting track, decision gates. Not FILI's shared record.
 - **.claude/** — CLAUDE.md (this file), launch.json dev config
 - **README.md** — project overview, how to contribute, critical path
 

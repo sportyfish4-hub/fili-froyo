@@ -57,4 +57,4 @@ Both founders have equal equity and co-decision authority per signed founder agr
 
 ---
 
-**Status:** In motion. Producer calls next week. Let's actually make this happen.
+**Status (2026-08-29):** Unreconciled. The plan above is pre-launch and has not been checked against reality — planned go-live was ~Aug 19 and nothing in `ROADMAP.md` or the KPI tracker has been marked done. Resolve with [`personal/fili-status-audit.md`](personal/fili-status-audit.md) by Sep 5, then update these docs to match what actually happened.
